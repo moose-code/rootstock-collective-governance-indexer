@@ -1,0 +1,214 @@
+type GovernorRootstockCollective_EIP712DomainChanged {
+  id: ID!
+}
+
+type GovernorRootstockCollective_Initialized {
+  id: ID!
+  version: BigInt!
+}
+
+type GovernorRootstockCollective_OwnershipTransferred {
+  id: ID!
+  previousOwner: String!
+  newOwner: String!
+}
+
+type GovernorRootstockCollective_ProposalCanceled {
+  id: ID!
+  proposalId: BigInt!
+}
+
+type GovernorRootstockCollective_ProposalCreated {
+  id: ID!
+  proposalId: BigInt!
+  proposer: String!
+  targets: [String!]!
+  values: [BigInt!]!
+  signatures: [String!]!
+  calldatas: [String!]!
+  voteStart: BigInt!
+  voteEnd: BigInt!
+  description: String!
+}
+
+type GovernorRootstockCollective_ProposalExecuted {
+  id: ID!
+  proposalId: BigInt!
+}
+
+type GovernorRootstockCollective_ProposalQueued {
+  id: ID!
+  proposalId: BigInt!
+  etaSeconds: BigInt!
+}
+
+type GovernorRootstockCollective_ProposalThresholdSet {
+  id: ID!
+  oldProposalThreshold: BigInt!
+  newProposalThreshold: BigInt!
+}
+
+type GovernorRootstockCollective_QuorumNumeratorUpdated {
+  id: ID!
+  oldQuorumNumerator: BigInt!
+  newQuorumNumerator: BigInt!
+}
+
+type GovernorRootstockCollective_TimelockChange {
+  id: ID!
+  oldTimelock: String!
+  newTimelock: String!
+}
+
+type GovernorRootstockCollective_Upgraded {
+  id: ID!
+  implementation: String!
+}
+
+type GovernorRootstockCollective_VoteCast {
+  id: ID!
+  voter: String!
+  proposalId: BigInt!
+  support: BigInt!
+  weight: BigInt!
+  reason: String!
+}
+
+type GovernorRootstockCollective_VoteCastWithParams {
+  id: ID!
+  voter: String!
+  proposalId: BigInt!
+  support: BigInt!
+  weight: BigInt!
+  reason: String!
+  params: String!
+}
+
+type GovernorRootstockCollective_VotingDelaySet {
+  id: ID!
+  oldVotingDelay: BigInt!
+  newVotingDelay: BigInt!
+}
+
+type GovernorRootstockCollective_VotingPeriodSet {
+  id: ID!
+  oldVotingPeriod: BigInt!
+  newVotingPeriod: BigInt!
+}
+
+type StRIFTokenV02_Approval {
+  id: ID!
+  owner: String!
+  spender: String!
+  value: BigInt!
+}
+
+type StRIFTokenV02_CollectiveRewardsAddressHasBeenChanged {
+  id: ID!
+  collectiveRewardsAddress: String!
+}
+
+type StRIFTokenV02_DelegateChanged {
+  id: ID!
+  delegator: String!
+  fromDelegate: String!
+  toDelegate: String!
+}
+
+type StRIFTokenV02_DelegateVotesChanged {
+  id: ID!
+  delegate: String!
+  previousVotes: BigInt!
+  newVotes: BigInt!
+}
+
+type StRIFTokenV02_EIP712DomainChanged {
+  id: ID!
+}
+
+type StRIFTokenV02_Initialized {
+  id: ID!
+  version: BigInt!
+}
+
+type StRIFTokenV02_OwnershipTransferred {
+  id: ID!
+  previousOwner: String!
+  newOwner: String!
+}
+
+type StRIFTokenV02_STRIFCollectiveRewardsErrorSkipChangedTo {
+  id: ID!
+  shouldBeSkipped: Boolean!
+}
+
+type StRIFTokenV02_Transfer {
+  id: ID!
+  from: String!
+  to: String!
+  value: BigInt!
+}
+
+type StRIFTokenV02_Upgraded {
+  id: ID!
+  implementation: String!
+}
+
+type OGContributorsRootstockCollective_AirDropLocked {
+  id: ID!
+  numMinted: BigInt!
+}
+
+type OGContributorsRootstockCollective_AirdropExecuted {
+  id: ID!
+  numMinted: BigInt!
+}
+
+type OGContributorsRootstockCollective_Approval {
+  id: ID!
+  owner: String!
+  approved: String!
+  tokenId: BigInt!
+}
+
+type OGContributorsRootstockCollective_ApprovalForAll {
+  id: ID!
+  owner: String!
+  operator: String!
+  approved: Boolean!
+}
+
+type OGContributorsRootstockCollective_BatchMetadataUpdate {
+  id: ID!
+  fromTokenId: BigInt!
+  toTokenId: BigInt!
+}
+
+type OGContributorsRootstockCollective_Initialized {
+  id: ID!
+  version: BigInt!
+}
+
+type OGContributorsRootstockCollective_MetadataUpdate {
+  id: ID!
+  tokenId: BigInt!
+}
+
+type OGContributorsRootstockCollective_OwnershipTransferred {
+  id: ID!
+  previousOwner: String!
+  newOwner: String!
+}
+
+type OGContributorsRootstockCollective_Transfer {
+  id: ID!
+  from: String!
+  to: String!
+  tokenId: BigInt!
+}
+
+type OGContributorsRootstockCollective_Upgraded {
+  id: ID!
+  implementation: String!
+}
+
